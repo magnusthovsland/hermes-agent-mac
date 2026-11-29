@@ -20,15 +20,15 @@
       "schedule_display": "0 2 * * *",
       "repeat": {
         "times": 365,
-        "completed": 177
+        "completed": 178
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-06T00:46:04.959471+02:00",
-      "next_run_at": "2026-11-29T02:00:00+01:00",
-      "last_run_at": "2026-11-28T02:02:41.888419+01:00",
+      "next_run_at": "2026-11-30T02:00:00+01:00",
+      "last_run_at": "2026-11-29T02:02:24.176098+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -48,14 +48,14 @@
       "profile": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T02:00:00+01:00",
-        "dispatched_at": "2026-11-28T02:00:06.476032+01:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-11-29T02:00:00+01:00",
+        "dispatched_at": "2026-11-29T02:00:06.746004+01:00",
+        "lateness_seconds": 6.7,
         "kind": "on_time"
       },
       "failure_streak": 0,
       "canonical_completions": [
-        "469884de9e694f1ab9d194e9dc787e30"
+        "45b13b136ca74375a7f5c53c6a23f059"
       ]
     },
     {
@@ -78,15 +78,15 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": 365,
-        "completed": 175
+        "completed": 176
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-06T02:29:46.917860+02:00",
-      "next_run_at": "2026-11-29T03:00:00+01:00",
-      "last_run_at": "2026-11-27T03:01:15.340527+01:00",
+      "next_run_at": "2026-11-30T03:00:00+01:00",
+      "last_run_at": "2026-11-28T03:00:54.079095+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -96,17 +96,17 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-11-28T03:00:06.581545+01:00",
-        "by": "Magnus-sin-Mini:731:71c9a60a374f4c05bc35a38824c17e43"
+        "at": "2026-11-29T03:00:06.864063+01:00",
+        "by": "Magnus-sin-Mini:731:e7824c907b1941a093ff9f3a26967376"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T03:00:00+01:00",
-        "dispatched_at": "2026-11-28T03:00:06.549812+01:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-11-29T03:00:00+01:00",
+        "dispatched_at": "2026-11-29T03:00:06.835947+01:00",
+        "lateness_seconds": 6.8,
         "kind": "on_time"
       },
       "failure_streak": 0
     }
   ],
-  "updated_at": "2026-11-28T03:00:06.581897+01:00"
+  "updated_at": "2026-11-29T03:00:06.864409+01:00"
 }

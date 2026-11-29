@@ -8,11 +8,9 @@ exit_code=0
 │ consent-gated-br… │                  │ local   │ local   │ enabled           │
 │ apple-ecosystem-… │ apple            │ local   │ local   │ enabled           │
 │ autonomous-codin… │ autonomous-ai-a… │ local   │ local   │ enabled           │
-│ computer-use      │ autonomous-ai-a… │ builtin │ builtin │ enabled           │
 │ creative-visual-… │ creative         │ local   │ local   │ enabled           │
 │ data-science-wor… │ data-science     │ local   │ local   │ enabled           │
 │ github-workflows  │ github           │ local   │ local   │ enabled           │
-│ advertising-plat… │ marketing        │ local   │ local   │ enabled           │
 │ media-content-wo… │ media            │ local   │ local   │ enabled           │
 │ mlops-model-oper… │ mlops            │ local   │ local   │ enabled           │
 │ communication-pl… │ productivity     │ local   │ local   │ enabled           │
@@ -32,6 +30,6 @@ exit_code=0
 │ software-develop… │ software-develo… │ local   │ local   │ enabled           │
 │ blocked-page-rec… │ web              │ builtin │ builtin │ enabled           │
 └───────────────────┴──────────────────┴─────────┴─────────┴───────────────────┘
-0 hub-installed, 2 builtin, 19 local — 21 enabled, 0 disabled
+0 hub-installed, 1 builtin, 18 local — 19 enabled, 0 disabled
 
 
