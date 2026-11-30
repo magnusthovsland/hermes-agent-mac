@@ -4,7 +4,7 @@ Sanitized backup of Magnus's local Hermes Agent setup on macOS.
 
 This repo represents the latest known safe snapshot in the root tree. Historical snapshots are handled by Git commits, not timestamped directories.
 
-Current snapshot UTC: `20261129T020008Z`
+Current snapshot UTC: `20261130T020008Z`
 
 Included:
 - sanitized Hermes config
