@@ -2,34 +2,33 @@ $ hermes skills list 2>&1 || true
 exit_code=0
 
                                 Installed Skills                                
-┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┓
-┃ Name              ┃ Category         ┃ Source  ┃ Trust   ┃ Status            ┃
-┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━┩
-│ consent-gated-br… │                  │ local   │ local   │ enabled           │
-│ apple-ecosystem-… │ apple            │ local   │ local   │ enabled           │
-│ autonomous-codin… │ autonomous-ai-a… │ local   │ local   │ enabled           │
-│ creative-visual-… │ creative         │ local   │ local   │ enabled           │
-│ data-science-wor… │ data-science     │ local   │ local   │ enabled           │
-│ github-workflows  │ github           │ local   │ local   │ enabled           │
-│ media-content-wo… │ media            │ local   │ local   │ enabled           │
-│ mlops-model-oper… │ mlops            │ local   │ local   │ enabled           │
-│ communication-pl… │ productivity     │ local   │ local   │ enabled           │
-│ document-product… │ productivity     │ local   │ local   │ enabled           │
-│ petdex            │ productivity     │ local   │ local   │ enabled           │
-│ productivity-ser… │ productivity     │ local   │ local   │ enabled           │
-│ godmode           │ red-teaming      │ local   │ local   │ enabled           │
-│ research-knowled… │ research         │ local   │ local   │ enabled           │
-│ smart-home-autom… │ smart-home       │ local   │ local   │ enabled           │
-│ frontend-web-del… │ software-develo… │ local   │ local   │ enabled           │
-│ plan              │ software-develo… │ local   │ local   │ enabled           │
-│                   │                  │         │         │ slash command     │
-│                   │                  │         │         │ /plan unavailable │
-│                   │                  │         │         │ — name taken by   │
-│                   │                  │         │         │ built-in; use     │
-│                   │                  │         │         │ /skill plan       │
-│ software-develop… │ software-develo… │ local   │ local   │ enabled           │
-│ blocked-page-rec… │ web              │ builtin │ builtin │ enabled           │
-└───────────────────┴──────────────────┴─────────┴─────────┴───────────────────┘
-0 hub-installed, 1 builtin, 18 local — 19 enabled, 0 disabled
+┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━┓
+┃ Name               ┃ Category           ┃ Source ┃ Trust ┃ Status            ┃
+┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━┩
+│ consent-gated-bro… │                    │ local  │ local │ enabled           │
+│ apple-ecosystem-a… │ apple              │ local  │ local │ enabled           │
+│ autonomous-coding… │ autonomous-ai-age… │ local  │ local │ enabled           │
+│ creative-visual-a… │ creative           │ local  │ local │ enabled           │
+│ data-science-work… │ data-science       │ local  │ local │ enabled           │
+│ github-workflows   │ github             │ local  │ local │ enabled           │
+│ media-content-wor… │ media              │ local  │ local │ enabled           │
+│ mlops-model-opera… │ mlops              │ local  │ local │ enabled           │
+│ communication-pla… │ productivity       │ local  │ local │ enabled           │
+│ document-producti… │ productivity       │ local  │ local │ enabled           │
+│ petdex             │ productivity       │ local  │ local │ enabled           │
+│ productivity-serv… │ productivity       │ local  │ local │ enabled           │
+│ godmode            │ red-teaming        │ local  │ local │ enabled           │
+│ research-knowledg… │ research           │ local  │ local │ enabled           │
+│ smart-home-automa… │ smart-home         │ local  │ local │ enabled           │
+│ frontend-web-deli… │ software-developm… │ local  │ local │ enabled           │
+│ plan               │ software-developm… │ local  │ local │ enabled           │
+│                    │                    │        │       │ slash command     │
+│                    │                    │        │       │ /plan unavailable │
+│                    │                    │        │       │ — name taken by   │
+│                    │                    │        │       │ built-in; use     │
+│                    │                    │        │       │ /skill plan       │
+│ software-developm… │ software-developm… │ local  │ local │ enabled           │
+└────────────────────┴────────────────────┴────────┴───────┴───────────────────┘
+0 hub-installed, 0 builtin, 18 local — 18 enabled, 0 disabled
 
 
