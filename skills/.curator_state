@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/Users/mt-infinity/.hermes/logs/curator/20261205-070027",
-  "last_run_at": "2026-12-05T07:00:27.020433+00:00",
-  "last_run_duration_seconds": 0.167307,
-  "last_run_summary": "auto: 1 archived; llm: skipped (consolidation off)",
+  "last_report_path": "/Users/mt-infinity/.hermes/logs/curator/20261212-072156",
+  "last_run_at": "2026-12-12T07:21:56.638705+00:00",
+  "last_run_duration_seconds": 0.053865,
+  "last_run_summary": "auto: 1 marked stale; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": "2026-10-10T04:21:19.956031+00:00",
   "paused": false,
-  "run_count": 26
+  "run_count": 27
 }
