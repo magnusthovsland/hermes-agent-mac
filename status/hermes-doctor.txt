@@ -76,9 +76,9 @@ exit_code=0
   ✓ ~/.hermes/memories/ directory exists
   ✓ MEMORY.md exists (2199 chars)
   ✓ USER.md exists (1363 chars)
-  ✓ ~/.hermes/state.db exists (384 sessions)
-    → state.db logical size 328.2 MB, 84,032 pages, 382 free, WAL 11.4 MB
-    → 18,183 messages, 384 sessions, journal_mode=wal, 1 process(es) holding the DB open (the host gateway (PID 731) serving profiles default)
+  ✓ ~/.hermes/state.db exists (385 sessions)
+    → state.db logical size 328.2 MB, 84,032 pages, 285 free, WAL 11.4 MB
+    → 18,205 messages, 385 sessions, journal_mode=wal, 1 process(es) holding the DB open (the host gateway (PID 731) serving profiles default)
     → FTS tables: messages_fts, messages_fts_trigram
     → WAL file is 11 MB (normal for active sessions)
   ✓ ~/.hermes/cron/ store is writable
