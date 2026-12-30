@@ -16,7 +16,7 @@ Use this reference when an OpenClaw instance is reachable but messages do not pr
    - `openclaw gateway status --deep`
    - `curl http://127.0.0.1:<port>/health`
 2. Verify channel transport separately from agent execution:
-   - `openclaw channels status --probe --deep`
+   - `openclaw channels status --probe` (check installed help before adding `--deep`; 2026.9.33 rejects it).
    - Treat `running/connected/works` as proof that Telegram/polling is not the main blocker.
 3. Inspect model/runtime/auth state:
    - `openclaw models status --agent <id>` for each affected agent.
@@ -102,6 +102,14 @@ When a user requires both a new model and stable-only software, verify those con
 If `openclaw` aborts with a missing Homebrew `libsimdjson` dylib, inspect the LaunchAgent's Node executable before reinstalling anything. The shell may select broken Node 22 while the gateway runs healthy Node 24; scope CLI commands to the gateway's working Node directory via PATH. Do not change global Node links just to run diagnostics. For a persistent CLI-only repair when `~/.local/bin` already precedes Homebrew in the user's interactive PATH, create an executable `~/.local/bin/openclaw` shell launcher that prepends the gateway's verified working Node directory and execs that Node with the installed OpenClaw entry point and `"$@"`. Verify resolution and gateway status in a fresh interactive login shell; do not rely on the diagnostic terminal's exported PATH. Leave global Node links and credentials untouched, and distinguish this scoped workaround from repairing the broken Homebrew Node installation.
 
 When a model is listed but a real turn fails with `Unknown model` under the Codex runtime, try one gateway restart, then a non-delivered `openclaw agent --model <known-working-model>` healthcheck. If that succeeds and the requested model still fails, back up config and restore only the affected agent's explicit model to the verified working one. Run another healthcheck without `--model` to prove effective configuration, probe channels, and report the model downgrade explicitly rather than claiming the original model is repaired. Inspect recent sessions for explicit model overrides before asking the user to test the existing chat.
+
+### Rejected subscription catalog models and stale overrides
+
+For `model_not_found` / `model_not_in_accessible_catalog`, extract only structured error/model/session identifiers from the current log path reported by `gateway status`; legacy `~/.openclaw/logs/gateway*.log` may be months out of date. Correlate run IDs with session keys rather than assuming a displayed session model caused a heartbeat failure. Inspect `agents.defaults.heartbeat.model` separately from agent defaults, active session `modelOverride`, and enabled cron payload models. Prove an alternate model with a non-delivered healthcheck before changing it, and disclose the explicit model substitution.
+
+On entries-based configuration use `agents.entries.<id>.model`, not an old list index. Clear only proven-stale active session overrides through supported `sessions.patch` (`model:null`, guarded with `expectedSessionId`); clear obsolete enabled-job overrides with `cron edit <id> --clear-model`. Read back exact targets and prove schedules, delivery settings and other payload fields unchanged. Do not run production cron jobs merely to test routing or touch disabled jobs unnecessarily. Keep sibling defaults when independently verified working.
+
+With extended-stable, 2026.9.33 rejects an explicit numeric `update --tag` as `extended-stable-tag-unsupported`; use the existing channel after verifying npm dist-tags and a dry-run. If candidate Doctor fails maintenance ownership and updater rolls back, inspect durable update status, settle via `update repair`, and verify actual CLI/gateway versions. A successful repair is not a successful upgrade. Prefer a verified narrow model repair over bypassing update ownership safeguards. Long updates can outlive a tool deadline; check process identity and update receipts before starting another operation.
 
 ### Catalog support is not runtime support
 
