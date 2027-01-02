@@ -16,8 +16,8 @@ exit_code=0
   ✓ Python 3.14.7
   ✓ SQLite 3.53.1
     → SQLite source id: 2026-05-05 10:34:17 c88b22011a54b4f6fbd149e9f8e4…
-    → state.db: WAL journal mode (330.0 MB)
-    → cron/executions.db: WAL journal mode (208.0 KB)
+    → state.db: WAL journal mode (331.6 MB)
+    → cron/executions.db: WAL journal mode (212.0 KB)
     → projects.db: WAL journal mode (44.0 KB)
     → verification_evidence.db: WAL journal mode (52.0 KB)
     → kanban.db: WAL journal mode (112.0 KB)
@@ -76,9 +76,9 @@ exit_code=0
   ✓ ~/.hermes/memories/ directory exists
   ✓ MEMORY.md exists (2199 chars)
   ✓ USER.md exists (1363 chars)
-  ✓ ~/.hermes/state.db exists (390 sessions)
-    → state.db logical size 330.1 MB, 84,511 pages, 0 free, WAL 11.4 MB
-    → 18,360 messages, 390 sessions, journal_mode=wal, 1 process(es) holding the DB open (the host gateway (PID 731) serving profiles default)
+  ✓ ~/.hermes/state.db exists (391 sessions)
+    → state.db logical size 331.6 MB, 84,886 pages, 342 free, WAL 11.4 MB
+    → 18,382 messages, 391 sessions, journal_mode=wal, 1 process(es) holding the DB open (the host gateway (PID 731) serving profiles default)
     → FTS tables: messages_fts, messages_fts_trigram
     → WAL file is 11 MB (normal for active sessions)
   ✓ ~/.hermes/cron/ store is writable
